@@ -115,6 +115,19 @@ h4 {
   animation: fade-in 0.35s ease;
 }
 
+@media (max-width: 639px) {
+  body.has-back-to-top #main-content :is(h1, h2, h3, p, li, label, figcaption),
+  body.has-back-to-top #main-content article a,
+  body.has-back-to-top footer :is(p, a, li, h2) {
+    padding-right: 3rem;
+  }
+
+  body.has-back-to-top #main-content,
+  body.has-back-to-top footer {
+    padding-bottom: 4.5rem;
+  }
+}
+
 @keyframes fade-in {
   from {
     opacity: 0;

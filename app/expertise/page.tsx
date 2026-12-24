@@ -36,7 +36,7 @@ export default function ExpertisePage() {
               <div className={`min-w-0 max-w-full ${index % 2 === 1 ? "lg:order-2" : ""}`}>
                 <h2 className="text-3xl font-semibold break-words">{area.title}</h2>
                 <p className="mt-4 text-lg leading-8 text-muted">{area.description}</p>
-                <p className="mt-4 text-sm leading-7 text-muted">
+                <p className="related-services mt-4 text-sm leading-7 text-muted">
                   Related services: {services.map((service) => service.shortTitle).join(", ")}.
                 </p>
               </div>
