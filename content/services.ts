@@ -11,6 +11,7 @@ export type ServiceItem = {
   intro: string[];
   capabilities: { title: string; description: string }[];
   benefits: string[];
+  forthcoming?: boolean;
 };
 
 export const services: ServiceItem[] = [
@@ -261,6 +262,23 @@ export const services: ServiceItem[] = [
       "Support for banks, cash management businesses, and corporate cash operations.",
       "A quote path for equipment only, or for supply with installation.",
     ],
+  },
+  {
+    slug: "mobile-assembling-unit",
+    href: "/services/mobile-assembling-unit",
+    title: "Mobile Assembling Unit",
+    shortTitle: "Mobile Assembling Unit",
+    summary:
+      "Service details are forthcoming. This page is a labeled placeholder until the service information is supplied.",
+    hero: "Service details are forthcoming.",
+    image: images.installation,
+    forthcoming: true,
+    intro: [
+      "Mobile Assembling Unit has been added to the AIM Solution website. The service details have not been supplied yet.",
+      "This page is a labeled placeholder. It does not list capabilities, locations, clients, response times, certifications, or project claims. The page will be updated when those details are provided.",
+    ],
+    capabilities: [],
+    benefits: [],
   },
 ];
 

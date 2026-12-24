@@ -13,6 +13,7 @@ const labels: Record<string, string> = {
   "atm-sales-supply": "ATM Sales & Supply",
   "atm-site-renovation": "ATM Site Renovation",
   "cash-handling-machines": "Cash Handling Machines",
+  "mobile-assembling-unit": "Mobile Assembling Unit",
   industries: "Industries",
   projects: "Projects",
   expertise: "Our Expertise",

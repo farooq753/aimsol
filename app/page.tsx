@@ -1,4 +1,4 @@
-import { Banknote, Building2, Cpu, Wrench } from "lucide-react";
+import { Banknote, Building2, Cpu, Truck, Wrench } from "lucide-react";
 import { ButtonLink } from "@/components/Buttons";
 import { CtaBand } from "@/components/CtaBand";
 import { IllustrativeImage } from "@/components/IllustrativeImage";
@@ -23,6 +23,7 @@ const icons = [
   <Cpu key="s" className="h-5 w-5" aria-hidden="true" />,
   <Building2 key="r" className="h-5 w-5" aria-hidden="true" />,
   <Banknote key="c" className="h-5 w-5" aria-hidden="true" />,
+  <Truck key="u" className="h-5 w-5" aria-hidden="true" />,
 ];
 
 export default function HomePage() {
@@ -77,8 +78,9 @@ export default function HomePage() {
           <Reveal>
             <h2 className="text-3xl font-semibold md:text-4xl">Core services</h2>
             <p className="mt-4 max-w-3xl text-lg leading-8 text-muted">
-              Four service lines cover the ATM lifecycle, from technical care and equipment supply to
-              site development and cash handling machines.
+              The service pages cover ATM maintenance, equipment supply, site renovation, cash
+              handling machines, and Mobile Assembling Unit. Details for Mobile Assembling Unit are
+              forthcoming.
             </p>
           </Reveal>
           <div className="mt-10 grid gap-6 md:grid-cols-2">

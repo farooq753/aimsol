@@ -26,6 +26,7 @@ export const navItems = [
       { href: "/services/atm-sales-supply", label: "ATM Sales & Supply" },
       { href: "/services/atm-site-renovation", label: "ATM Site Renovation" },
       { href: "/services/cash-handling-machines", label: "Cash Handling Machines" },
+      { href: "/services/mobile-assembling-unit", label: "Mobile Assembling Unit" },
     ],
   },
   { href: "/industries", label: "Industries" },
@@ -49,6 +50,7 @@ export const quoteServices = [
   "ATM Sales & Supply",
   "ATM Site Renovation",
   "Cash Handling Machines",
+  "Mobile Assembling Unit",
   "Other Services",
 ] as const;
 
